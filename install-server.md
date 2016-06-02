@@ -1,0 +1,1 @@
+Save contents of NGCCMeFEC/server to /home/pi/ on the Pi which will act as the server.
