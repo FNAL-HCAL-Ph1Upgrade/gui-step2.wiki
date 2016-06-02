@@ -1,5 +1,5 @@
 #NGCCMeFEC
-###What it is, how to use it, how to help develop it
+####What it is, how to use it, and how to help develop it
 
 ##Background
 NGCCMeFEC stands for New Generation Clock-Control-Module Emulator Front End Controls
