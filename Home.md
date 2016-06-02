@@ -12,6 +12,6 @@ There are two main components to this software. A server runs on a Raspberry Pi,
 
 The server is run from the pi, using a shell script or a crontab. For more detailed information, please see [[Running the Server|run-server]].
 
-The client is run from any *nix machine on the same local network as the pi, using a python script. For more detailed information, please see [[Running the Client|run-client]]
+The client is run from any *nix machine *on the same local network as the pi*, using a python script. For more detailed information, please see [[Running the Client|run-client]]
 
 ##Development Guide
